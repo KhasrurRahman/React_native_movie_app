@@ -1,50 +1,135 @@
-# Welcome to your Expo app 👋
+# 🎬 Movie App - React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+My **first React Native mobile app**! This project is inspired by a YouTube tutorial and built as a learning experience. I'm still learning and improving it every day! 🚀
 
-## Get started
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-1. Install dependencies
+## 📱 About This Project
 
+A movie discovery app that allows users to browse popular movies, search for their favorites, and view movie details. Built with React Native and powered by The Movie Database (TMDB) API.
+
+**This is my learning journey into mobile app development!** 🎓
+
+## ✨ Features
+
+- 🏠 **Home Screen** - Browse popular and trending movies
+- 🔍 **Search** - Search for any movie by title
+- 🎬 **Movie Cards** - Beautiful movie cards with posters, ratings, and release year
+- 📑 **Tab Navigation** - Easy navigation between Home, Search, Saved, and Profile
+- 🎨 **Modern UI** - Clean and beautiful design with NativeWind (TailwindCSS)
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| **React Native** | Mobile app framework |
+| **Expo** | Development platform & tools |
+| **Expo Router** | File-based navigation |
+| **TypeScript** | Type-safe JavaScript |
+| **NativeWind** | TailwindCSS for React Native |
+| **TMDB API** | Movie data and images |
+
+## 📦 Installation
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- npm or yarn
+- Expo Go app on your phone (for testing)
+
+### Steps
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/React_native_movie_app.git
+   cd React_native_movie_app
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
+3. **Set up environment variables**
+   
+   Create a `.env` file in the root directory:
+   ```
+   EXPO_PUBLIC_MOVIE_API_KEY=your_tmdb_access_token_here
+   ```
+   
+   Get your API token from [TMDB](https://www.themoviedb.org/settings/api)
 
+4. **Start the app**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+5. **Run on your device**
+   - Scan the QR code with Expo Go (Android)
+   - Scan with Camera app (iOS)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📁 Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+```
+app/
+├── (tabs)/           # Tab-based screens
+│   ├── index.tsx     # Home screen
+│   ├── search.tsx    # Search screen
+│   ├── saved.tsx     # Saved movies
+│   └── profile.tsx   # User profile
+├── movie/
+│   └── [id].tsx      # Movie details (dynamic route)
+└── _layout.tsx       # Root layout
 
-## Get a fresh project
+components/
+├── MoviesCard.tsx    # Movie card component
+└── searchBar.tsx     # Search input component
 
-When you're ready, run:
+services/
+├── api.ts            # TMDB API calls
+└── useFetch.ts       # Custom fetch hook
 
-```bash
-npm run reset-project
+constants/
+├── icons.ts          # App icons
+└── images.ts         # App images
+
+interfaces/
+└── interfaces.d.ts   # TypeScript interfaces
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🎯 What I Learned
 
-## Learn more
+- ✅ Setting up a React Native project with Expo
+- ✅ File-based routing with Expo Router
+- ✅ Using TypeScript for type safety
+- ✅ Styling with NativeWind (TailwindCSS)
+- ✅ Fetching data from external APIs
+- ✅ Creating custom hooks (useFetch)
+- ✅ Managing state with useState and useEffect
+- ✅ Building reusable components
+- ✅ Handling environment variables
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🚧 Still Working On
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- [ ] Save favorite movies
+- [ ] User profile functionality
+- [ ] Movie details page improvements
+- [ ] Better error handling
+- [ ] Loading animations
 
-## Join the community
+## 🙏 Credits
 
-Join our community of developers creating universal apps.
+- Tutorial inspiration from YouTube
+- Movie data from [TMDB](https://www.themoviedb.org/)
+- Icons and images from various sources
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📄 License
+
+This project is for learning purposes.
+
+---
+
+Made with ❤️ while learning React Native
